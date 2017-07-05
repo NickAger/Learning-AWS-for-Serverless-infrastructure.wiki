@@ -1,2 +1,2 @@
-ARN - Amazon Resource Name
-IAM - Identity and Access Management
+* ARN - Amazon Resource Name
+* IAM - Identity and Access Management
