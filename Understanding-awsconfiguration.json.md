@@ -17,7 +17,7 @@ Given a JSON such as:
   },
   "CognitoUserPool": {
     "Default": {
-      "PoolId": "eu-west-2_UeOgS1R4X",
+      "PoolId": "eu-west-2_xxxxx",
       "AppClientId": "xxxxxxnv9dtumvk0tl838gk",
       "AppClientSecret": "xxxxxxxro5713qp9iaei2tn5gvms49otdgek5a1pabh3keqj4",
       "Region": "eu-west-2"
@@ -40,15 +40,15 @@ which gives:
 awsInfo.rootInfoDictionary = ["CredentialsProvider": {
     CognitoIdentity =     {
         Default =         {
-            PoolId = "eu-west-2:f1b206c8-d1dd-43b2-90bb-07bea2d9cec0";
+            PoolId = "eu-west-2:xxxx-d1dd-43b2-90bb-07bea2d9cec0";
             Region = "eu-west-2";
         };
     };
 }, "CognitoUserPool": {
     Default =     {
-        AppClientId = 658lsfo11nv9dtumvk0tl838gk;
-        AppClientSecret = gs708v7s1ro5713qp9iaei2tn5gvms49otdgek5a1pabh3keqj4;
-        PoolId = "eu-west-2_UeOgS1R4X";
+        AppClientId = xxxxx11nv9dtumvk0tl838gk;
+        AppClientSecret = xxxxro5713qp9iaei2tn5gvms49otdgek5a1pabh3keqj4;
+        PoolId = "eu-west-2_xxxxxx";
         Region = "eu-west-2";
     };
 }, "IdentityManager": {
