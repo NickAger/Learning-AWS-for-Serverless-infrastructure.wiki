@@ -1,5 +1,6 @@
 https://github.com/lambci/docker-lambda
 > Docker images and test runners that replicate the live AWS Lambda environment
+> A sandboxed local environment that replicates the live AWS Lambda environment almost identically – including installed software and libraries, file structure and permissions, environment variables, context objects and behaviors – even the user and running process are the same.
 
 https://github.com/iron-io/lambda
 
