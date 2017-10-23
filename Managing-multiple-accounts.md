@@ -1,0 +1,2 @@
+* [Creating AWS Accounts From The Command Line With AWS Organizations](https://alestic.com/2017/09/aws-organizations-cli/)
+* [AWS bastions and assume-role](https://news.ycombinator.com/item?id=15532049)
