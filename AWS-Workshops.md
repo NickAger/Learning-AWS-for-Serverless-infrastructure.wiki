@@ -16,6 +16,7 @@ Workshops worth doing:
 * [Event_Driven_Systems_With_CDK](https://eventbus-cdk.workshop.aws/)
 * [Amazon DynamoDB Workshop & Labs](https://amazon-dynamodb-labs.workshop.aws/)
 * [Serverless Identity](https://identity-round-robin.awssecworkshops.com/serverless/)
+* [Async-messaging Workshop](https://async-messaging.workshop.aws/)
 
 
 
