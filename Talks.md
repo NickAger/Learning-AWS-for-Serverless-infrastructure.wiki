@@ -3,3 +3,4 @@
 * Bob gregory - great talk.
 * Good overview of different messaging within AWS ie Kinesis, EventBridge, SQS, SNS
 * EventBridge is a PUB/SUB broker technology in which producers and consumers don't know about each other only about the event broker ie EventBridge.
+* Kenesis is used for analytics
